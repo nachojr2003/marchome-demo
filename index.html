@@ -1,0 +1,1159 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marc Home | Expertos en Pisos y Revestimientos</title>
+<meta name="description" content="Marc Home Center — pisos laminados, pisos SPC, wall panel, molduras, cornisas y zócalos. Instalación y acabados para casas y oficinas en Lima, Perú.">
+<link rel="icon" href="./assets/favicon-32.png" sizes="32x32">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=DM+Sans:400,400italic,500,500italic,700,700italic,900&display=swap">
+<style>
+/* ---------- fuentes de iconos (auto-hospedadas: hotlinkear al cliente falla por CORS) ---------- */
+@font-face{font-family:'icomoon';src:url('./assets/icomoon.ttf') format('truetype');font-weight:normal;font-style:normal;font-display:block}
+@font-face{font-family:'FA Brands';src:url('./assets/fa-brands-400.woff2') format('woff2');font-weight:400;font-style:normal;font-display:block}
+
+.icon{font-family:'icomoon'!important;font-style:normal;font-weight:normal;font-variant:normal;text-transform:none;line-height:1;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;display:inline-block}
+.icon-paper-plane:before{content:"\e911"}
+.icon-phone-call:before{content:"\e913"}
+.icon-location:before{content:"\e90e"}
+.icon-right-arrow:before{content:"\e917"}
+.icon-search:before{content:"\e918"}
+.fab{font-family:'FA Brands';font-style:normal;font-weight:400;line-height:1;display:inline-block;-webkit-font-smoothing:antialiased}
+.fa-facebook-f:before{content:"\f39e"}
+.fa-whatsapp:before{content:"\f232"}
+.fa-instagram:before{content:"\f16d"}
+.fa-tiktok:before{content:"\e07b"}
+
+/* ---------- tokens de marca (medidos del sitio real) ---------- */
+:root{
+  --red:#8A0A19;        /* floens-base */
+  --rose:#C5726C;       /* floens-base2 */
+  --dark:#2B1E16;       /* floens-black2 */
+  --text:#7A736A;
+  --text-gray:#9A8B82;
+  --beige:#F2EEEA;      /* floens-white2 */
+  --border:#DED8D3;
+  --font:'DM Sans','Segoe UI Emoji','Apple Color Emoji','Noto Color Emoji',sans-serif;
+}
+
+/* ---------- base ---------- */
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:#fff;font-family:var(--font);font-size:16px;line-height:1.75;color:var(--text);-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;overflow-x:hidden}
+img{max-width:100%;height:auto;display:block}
+h1,h2,h3,h4,h5,h6{margin:0 0 10px;font-family:var(--font);color:var(--dark);font-weight:700;line-height:1.2}
+p{margin:0 0 15px}
+a{color:inherit;text-decoration:none}
+ul{margin:0;padding:0;list-style:none}
+button{font-family:inherit}
+.container{width:100%;max-width:1200px;margin:0 auto;padding:0 15px}
+.container-fluid{width:100%;max-width:1702px;margin:0 auto;padding:0 15px}
+
+/* ---------- boton (floens-btn) ---------- */
+.btn{display:inline-block;vertical-align:middle;border:none;outline:none;background-color:var(--red);color:#fff;font-size:15px;font-weight:700;font-family:var(--font);padding:20px 75px 20px 20.5px;transition:500ms;text-transform:uppercase;cursor:pointer;position:relative;overflow:hidden;text-align:center;line-height:1;z-index:1}
+.btn::before,.btn::after{content:"";background-color:var(--dark);height:50%;width:0;position:absolute;transition:500ms cubic-bezier(.785,.135,.15,.86);z-index:-1}
+.btn::before{top:0;left:0;right:auto}
+.btn::after{bottom:0;right:0;left:auto}
+.btn:hover::before{width:100%;right:0;left:auto}
+.btn:hover::after{width:100%;left:0;right:auto}
+.btn span{position:relative;top:1px;color:inherit}
+.btn i{position:absolute;top:50%;right:20px;transform:translateY(-50%);font-size:23.88px;color:inherit;transition:all 400ms ease}
+.btn i::after{content:"";width:1px;height:100%;position:absolute;top:50%;transform:translateY(-50%);left:-15px;background-color:rgba(255,255,255,.3)}
+.btn--dark{background-color:var(--dark)}
+.btn--dark::before,.btn--dark::after{background-color:var(--red)}
+
+/* ---------- topbar ---------- */
+.topbar{display:none;background-color:var(--dark)}
+@media (min-width:1000px){.topbar{display:block}}
+.topbar__inner{display:flex;align-items:center;justify-content:space-between;padding:15.5px 0}
+.topbar__info{display:flex;align-items:center}
+.topbar__info__item{position:relative;display:flex;align-items:center;font-size:15px;color:var(--text-gray);text-transform:lowercase;line-height:1.2}
+.topbar__info__item+.topbar__info__item{margin-left:31px}
+.topbar__info__item .icon{margin-right:11px;font-size:18px;line-height:27px;color:var(--red)}
+.topbar__info__item .icon-location{font-size:16px}
+.topbar__info__item a{color:inherit;transition:all 500ms ease}
+.topbar__info__item a:hover{color:var(--red)}
+.topbar__social{display:flex;align-items:center;justify-content:flex-end}
+.topbar__social a{font-size:15.65px;color:var(--text);transition:all 400ms ease}
+.topbar__social a+a{margin-left:19px}
+.topbar__social a:hover{color:var(--red)}
+
+/* ---------- header ---------- */
+.header{background-color:#fff;position:sticky;top:0;z-index:30}
+.header__inner{display:flex;align-items:center;justify-content:space-between;position:relative}
+@media (max-width:1199px){.header__inner{padding-top:20px;padding-bottom:20px}}
+.header__left{display:flex;align-items:center}
+.header__logo{margin-right:162px}
+@media (max-width:1399px){.header__logo{margin-right:60px}}
+@media (max-width:1199px){.header__logo{margin-right:0}}
+.header__logo img{width:134px;height:auto}
+@media (max-width:360px){.header__logo img{width:90px}}
+.menu{display:none;align-items:center}
+@media (min-width:1200px){.menu{display:flex}}
+.menu>li{padding-top:52px;padding-bottom:52px;position:relative}
+.menu>li+li{margin-left:39px}
+.menu>li>a{font-size:16px;display:flex;align-items:center;color:var(--text);font-weight:500;text-transform:capitalize;line-height:1;transition:all 500ms ease}
+.menu>li.current>a,.menu>li>a:hover{color:var(--dark);text-shadow:0 0 .5px currentColor}
+.header__right{display:flex;align-items:center;justify-content:flex-end}
+.header__search{font-size:16px;margin-left:20px;display:flex;align-items:center;color:#000;transition:all 500ms ease}
+.header__search:hover{color:var(--red)}
+.header__btn{margin-left:60px;padding-top:22.5px;padding-bottom:22.5px}
+@media (max-width:1199px){.header__btn{display:none}}
+.burger{display:flex;flex-direction:column;justify-content:space-between;width:26px;height:20px;cursor:pointer}
+.burger span{display:block;height:2px;width:100%;background-color:var(--dark)}
+@media (min-width:1200px){.burger{display:none}}
+
+/* ---------- hero ---------- */
+.hero{position:relative;background:#fff}
+.hero__carousel{position:relative;width:100%}
+@media (min-width:1400px){.hero__carousel{width:calc(100% - 80px)}}
+@media (min-width:1600px){.hero__carousel{width:calc(100% - 115px)}}
+.hero__item{position:relative;overflow:hidden;padding:186px 0 219px}
+@media (max-width:1399px){.hero__item{padding-bottom:300px}}
+@media (max-width:991px){.hero__item{padding:130px 0 350px}}
+@media (max-width:767px){.hero__item{padding-top:120px}}
+@media (max-width:575px){.hero__item{padding:110px 0 340px}}
+.hero__bg{position:absolute;top:0;left:0;right:0;bottom:0;background-repeat:no-repeat;background-position:top;background-size:cover;transform:scale(1.3)}
+.hero__bg::after{content:"";position:absolute;top:0;left:0;right:0;bottom:0;background-color:rgba(0,0,0,.5)}
+.hero__wrapper{position:relative;z-index:1;display:grid;grid-template-columns:calc(69% - 60px) 31%;gap:60px;align-items:center;width:100%;max-width:1200px;margin:0 auto;padding:0 15px}
+@media (max-width:1399px){.hero__wrapper{grid-template-columns:calc(60% - 60px) 40%}}
+@media (max-width:991px){.hero__wrapper{grid-template-columns:1fr}}
+@media (min-width:1400px){.hero__wrapper{padding-left:100px;padding-right:200px;max-width:100%;margin:0}}
+@media (min-width:1600px){.hero__wrapper{padding-left:150px;padding-right:200px}}
+.hero__tagline{display:inline-block;padding:8px 30px;font-size:16px;color:#fff;font-weight:500;line-height:normal;letter-spacing:3.2px;text-transform:uppercase;background-color:rgba(255,255,255,.2);margin:0 0 19px}
+@media (max-width:991px){.hero__tagline{padding:8px 20px;font-size:14px}}
+@media (max-width:575px){.hero__tagline{font-size:12px}}
+.hero__title{font-size:90px;color:#fff;line-height:1;text-transform:uppercase;margin:0 0 32px;font-weight:700}
+@media (max-width:1799px){.hero__title{font-size:80px}}
+@media (max-width:1599px){.hero__title{font-size:70px}}
+@media (max-width:1199px){.hero__title{font-size:55px}}
+@media (max-width:767px){.hero__title{font-size:45px}}
+@media (max-width:575px){.hero__title{font-size:40px}}
+@media (max-width:425px){.hero__title{font-size:35px}}
+.hero__image{position:relative;top:-5px}
+@media (max-width:1199px){.hero__image{top:-30px}}
+@media (max-width:991px){.hero__image{margin-top:70px;top:0}}
+@media (max-width:425px){.hero__image{margin-top:80px}}
+@media (max-width:412px){.hero__image{margin-top:100px}}
+.hero__image__one{position:relative;width:100%;max-width:305px;margin-left:auto}
+@media (max-width:1399px){.hero__image__one{margin-right:auto}}
+@media (max-width:1199px){.hero__image__one{margin-left:0;margin-right:0}}
+.hero__image__two{position:absolute;right:-77px;bottom:-96px;width:254px}
+@media (max-width:1399px){.hero__image__two{right:0}}
+@media (max-width:991px){.hero__image__two{right:auto;left:77px}}
+@media (max-width:412px){.hero__image__two{left:50px}}
+@media (max-width:375px){.hero__image__two{left:30px}}
+.hero__inner{width:100%;max-width:305px;height:244px;-webkit-clip-path:polygon(30% 0,100% 0%,68% 100%,0% 100%);clip-path:polygon(30% 0,100% 0%,68% 100%,0% 100%);padding:10px 15px;background-color:#fff}
+.hero__inner img{width:100%;display:block;height:100%;-webkit-clip-path:polygon(30% 0,100% 0%,68% 100%,0% 100%);clip-path:polygon(30% 0,100% 0%,68% 100%,0% 100%);object-fit:cover}
+.hero__pill{position:absolute;margin:0;padding:2px 6px;border-radius:100px;display:inline-block;font-size:12px;font-weight:700;color:var(--red);line-height:normal;text-transform:uppercase;background-color:#fff;white-space:nowrap}
+.hero__tiles{position:absolute;top:-11px;right:-57px;width:125px;height:51px;border-right:1px solid #fff;border-bottom:1px solid #fff}
+@media (max-width:1399px){.hero__tiles{right:-30px}}
+@media (max-width:412px){.hero__tiles{top:-30px;right:20px;z-index:-1}}
+@media (max-width:375px){.hero__tiles{right:50px}}
+.hero__tiles__circle{display:flex;align-items:center;justify-content:center;position:absolute;top:-45px;right:-21px;width:42px;height:42px;border-radius:50%;background-color:rgba(255,255,255,.4)}
+.hero__tiles__circle::after{content:"";width:10px;height:10px;border-radius:50%;background-color:#fff}
+.hero__tiles__title{top:-76px;right:-48px}
+.hero__shape{position:absolute;left:-115px;bottom:-8px;width:159px;height:51px;border-top:1px solid #fff;border-left:1px solid #fff}
+@media (max-width:1599px){.hero__shape{left:-90px}}
+@media (max-width:1199px){.hero__shape{left:-70px}}
+@media (max-width:991px){.hero__shape{left:-30px}}
+@media (max-width:412px){.hero__shape{width:120px;left:50px;bottom:-30px;z-index:-1}}
+.hero__shape__circle{display:flex;align-items:center;justify-content:center;position:absolute;left:-14px;bottom:-33px;width:28px;height:28px;border-radius:50%;background-color:rgba(255,255,255,.4)}
+.hero__shape__circle::after{content:"";width:8px;height:8px;border-radius:50%;background-color:#fff}
+/* -66px y no -76px: el h5 del tema arrastra 10px de margin-bottom */
+.hero__shape__title{bottom:-66px;left:-48px}
+.hero__counter{display:none;align-items:center;gap:24px;position:absolute}
+@media (min-width:1400px){.hero__counter{display:flex;right:-77px;top:240px;transform:rotate(-90deg)}}
+.hero__counter__total{position:relative;font-size:16px;color:var(--dark);font-weight:500;line-height:normal;text-transform:uppercase}
+.hero__counter__total::after{content:"";position:absolute;top:50%;right:-12px;transform:translateY(-50%);width:1px;height:calc(100% - 3px);background-color:var(--border)}
+.hero__counter__current{font-size:35px;color:var(--rose);font-weight:700;line-height:normal;text-transform:uppercase}
+.hero__nav{display:none;border:0;outline:0;position:absolute;overflow:hidden;cursor:pointer;padding:20px 34.5px;align-items:center;gap:10px;background-color:var(--beige);font-size:16px;color:var(--rose);font-weight:500;line-height:normal;text-transform:uppercase;transition:all 500ms ease;z-index:11}
+.hero__nav i{font-size:24px;color:inherit}
+@media (min-width:1400px){
+  .hero__nav{display:flex}
+  .hero__nav--prev{right:-103px;bottom:39px;transform:rotate(90deg)}
+  .hero__nav--next{right:-39px;bottom:181px;transform:rotate(-90deg)}
+}
+
+/* ---------- titulo de seccion ---------- */
+.sec-title{display:flex;align-items:flex-start;gap:23px}
+.sec-title__tagline{position:relative;top:-21px;margin:30px 0 0;color:var(--rose);font-weight:500;font-size:16px;line-height:1;text-transform:uppercase;writing-mode:vertical-rl;transform:rotate(180deg)}
+.sec-title__tagline::before{content:"";position:absolute;top:-26px;left:0;width:16px;height:16px;background-color:var(--rose)}
+.sec-title__tagline::after{content:"";position:absolute;top:-20px;right:0;width:10px;height:10px;background-color:var(--red)}
+.sec-title__title{margin:0;font-size:55px;color:var(--dark);font-weight:700;line-height:1.09;letter-spacing:-1.65px}
+@media (max-width:991px){.sec-title__title{font-size:42px}}
+@media (max-width:575px){.sec-title__title{font-size:32px;letter-spacing:-.8px}}
+.sec-title--center{display:block;text-align:center}
+.sec-title--center .sec-title__tagline{display:inline-block;margin:0 0 0 27px;top:0;writing-mode:horizontal-tb;transform:none}
+.sec-title--center .sec-title__tagline::before{top:-1px;left:-27px}
+.sec-title--center .sec-title__tagline::after{top:-1px;left:-21px}
+.sec-title--center .sec-title__title{margin-top:14px}
+
+/* ---------- nosotros ---------- */
+.about{position:relative;background-color:var(--beige);padding:120px 0}
+@media (max-width:991px){.about{padding:80px 0}}
+@media (max-width:575px){.about{padding:60px 0}}
+.about__bg{position:absolute;top:0;left:0;right:0;bottom:0;background-repeat:no-repeat;background-position:top;background-size:cover;opacity:.6}
+.about .container{position:relative;z-index:1}
+.about__grid{display:grid;grid-template-columns:370px 1fr;gap:240px;align-items:center}
+@media (max-width:1199px){.about__grid{grid-template-columns:320px 1fr;gap:190px}}
+@media (max-width:991px){.about__grid{grid-template-columns:1fr;gap:120px}}
+.about__image{position:relative;width:100%;max-width:370px}
+.about__image img{width:100%}
+.about__image__float{position:absolute;top:50%;right:-170px;transform:translateY(-50%);width:100%;max-width:270px;border:10px solid #fff;box-shadow:0 10px 60px rgba(0,0,0,.15)}
+@media (max-width:1199px){.about__image__float{right:-130px;max-width:230px}}
+@media (max-width:575px){.about__image__float{right:-10px;max-width:170px}}
+.about__experience{position:absolute;top:50%;left:-70px;transform:translateY(-50%);background-color:var(--red);color:#fff;width:140px;height:150px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:10px}
+@media (max-width:1199px){.about__experience{left:-40px}}
+@media (max-width:575px){.about__experience{left:-10px;width:110px;height:120px}}
+.about__experience b{display:block;font-size:60px;line-height:1;font-weight:700;color:#fff}
+@media (max-width:575px){.about__experience b{font-size:44px}}
+.about__experience span{display:block;font-size:14px;line-height:1.3;margin-top:8px;text-transform:capitalize}
+.about__content .sec-title{padding-bottom:27px;margin-bottom:23px}
+.about__text-title{font-size:20px;color:var(--red);line-height:1.4;margin-bottom:15px}
+.about__text{margin-bottom:26px}
+.about__list{display:grid;grid-template-columns:1fr 1fr;gap:8px 40px;margin-bottom:43px}
+@media (max-width:575px){.about__list{grid-template-columns:1fr}}
+.about__list li{display:flex;align-items:center;gap:11px;font-size:15px;color:var(--dark);font-weight:700;line-height:1.75;text-transform:capitalize}
+.about__list li::before{content:"";flex:0 0 auto;width:10px;height:6px;border-left:2px solid var(--red);border-bottom:2px solid var(--red);transform:rotate(-45deg);margin-top:-4px}
+
+/* ---------- banner 360 ---------- */
+.banner{position:relative;padding:100px 0;text-align:center;background-color:var(--dark);background-image:url('./assets/pisos-spc.jpg');background-position:center center;background-size:cover;background-repeat:no-repeat}
+.banner::before{content:"";position:absolute;top:0;left:0;right:0;bottom:0;background-color:rgba(0,0,0,.55)}
+.banner .container{position:relative;z-index:1}
+.banner h2{font-size:48px;color:#fff;margin:0 0 14px;line-height:1.1;letter-spacing:-1.2px}
+@media (max-width:991px){.banner h2{font-size:36px}}
+@media (max-width:575px){.banner h2{font-size:28px;letter-spacing:-.5px}}
+.banner p{color:rgba(255,255,255,.82);max-width:560px;margin:0 auto 32px;font-size:17px}
+
+/* ---------- productos ---------- */
+.products{padding:110px 0 120px;background:#fff}
+@media (max-width:991px){.products{padding:80px 0}}
+@media (max-width:575px){.products{padding:60px 0}}
+.filters{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:38px 0 50px}
+.filters span{font-size:14px;font-weight:500;color:var(--text);padding:9px 20px;border:1px solid var(--border);border-radius:100px;line-height:1.2;transition:all 400ms ease;cursor:default}
+.filters span.is-active{background-color:var(--dark);border-color:var(--dark);color:#fff}
+.products__grid{display:grid;grid-template-columns:repeat(3,1fr);gap:30px}
+@media (max-width:991px){.products__grid{grid-template-columns:repeat(2,1fr);gap:22px}}
+@media (max-width:575px){.products__grid{grid-template-columns:1fr}}
+.product__media{position:relative;overflow:hidden;background-color:var(--beige);aspect-ratio:366/380}
+.product__media img{width:100%;height:100%;object-fit:cover;transition:transform 700ms ease}
+.product:hover .product__media img{transform:scale(1.06)}
+.product__cat{display:block;font-size:12px;color:var(--text);text-transform:capitalize;margin:18px 0 4px;line-height:1.4}
+.product__title{font-size:20px;margin:0;line-height:1.3;transition:color 400ms ease}
+.product:hover .product__title{color:var(--red)}
+.products__more{text-align:center;margin-top:55px}
+
+/* ---------- servicios ---------- */
+.services{padding:110px 0 120px;background-color:var(--beige)}
+@media (max-width:991px){.services{padding:80px 0}}
+@media (max-width:575px){.services{padding:60px 0}}
+.services__grid{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin-top:55px}
+@media (max-width:991px){.services__grid{grid-template-columns:repeat(2,1fr);gap:22px}}
+@media (max-width:575px){.services__grid{grid-template-columns:1fr}}
+.service{background:#fff;display:flex;flex-direction:column;height:100%}
+.service__media{overflow:hidden;aspect-ratio:310/205}
+.service__media img{width:100%;height:100%;object-fit:cover;transition:transform 700ms ease}
+.service:hover .service__media img{transform:scale(1.07)}
+.service__body{padding:26px 28px 30px;display:flex;flex-direction:column;flex:1 1 auto}
+.service__body h3{font-size:20px;line-height:1.35;margin:0 0 10px}
+.service__body p{font-size:15px;margin:0 0 18px;flex:1 1 auto}
+.service__link{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--red);display:inline-flex;align-items:center;gap:9px}
+.service__link i{font-size:18px}
+.service--cta{background-color:var(--red);color:#fff;justify-content:center;padding:40px 32px}
+.service--cta h3{color:#fff;font-size:26px;line-height:1.25;margin-bottom:12px}
+.service--cta p{color:rgba(255,255,255,.85);margin-bottom:24px}
+.service--cta .btn{background-color:#fff;color:var(--red)}
+.service--cta .btn::before,.service--cta .btn::after{background-color:var(--dark)}
+.service--cta .btn:hover{color:#fff}
+.service--cta .btn i::after{background-color:rgba(138,10,25,.3)}
+.service--cta .btn:hover i::after{background-color:rgba(255,255,255,.3)}
+
+/* ---------- footer ---------- */
+.footer{background-color:var(--dark);color:var(--text-gray);padding:90px 0 0}
+@media (max-width:575px){.footer{padding-top:60px}}
+.footer__grid{display:grid;grid-template-columns:1.4fr 1fr 1.3fr 1.5fr;gap:40px}
+@media (max-width:991px){.footer__grid{grid-template-columns:1fr 1fr;gap:40px 30px}}
+@media (max-width:575px){.footer__grid{grid-template-columns:1fr}}
+.footer__logo img{width:150px;filter:brightness(0) invert(1);opacity:.95}
+.footer__about p{margin:22px 0 24px;font-size:15px;line-height:1.8}
+.footer h4{color:#fff;font-size:20px;margin:0 0 22px}
+.footer li+li{margin-top:9px}
+.footer a{transition:color 400ms ease}
+.footer a:hover{color:#fff}
+.footer__contact li{display:flex;gap:12px;align-items:flex-start;font-size:15px;line-height:1.6}
+.footer__contact .icon{color:var(--red);font-size:16px;position:relative;top:4px}
+.footer__social{display:flex;gap:14px}
+.footer__social a{width:38px;height:38px;border:1px solid rgba(255,255,255,.18);display:flex;align-items:center;justify-content:center;font-size:14px;transition:all 400ms ease}
+.footer__social a:hover{background-color:var(--red);border-color:var(--red);color:#fff}
+.footer__bottom{margin-top:70px;border-top:1px solid rgba(255,255,255,.12);padding:24px 0 28px;text-align:center;font-size:14px}
+@media (max-width:575px){.footer__bottom{margin-top:45px}}
+</style>
+</head>
+<body>
+
+<!-- ===================== TOPBAR ===================== -->
+<div class="topbar">
+  <div class="container-fluid">
+    <div class="topbar__inner">
+      <ul class="topbar__info">
+        <li class="topbar__info__item"><span class="icon icon-paper-plane" aria-hidden="true"></span><a href="mailto:ventas@marchomecenter.com">ventas@marchomecenter.com</a></li>
+        <li class="topbar__info__item"><span class="icon icon-phone-call" aria-hidden="true"></span><a href="tel:51998266538">998 266 538</a></li>
+        <li class="topbar__info__item"><span class="icon icon-location" aria-hidden="true"></span><a href="#contacto">Av. Paseo de la República 1576, 2do piso - Lince, Lima, Perú</a></li>
+      </ul>
+      <div class="topbar__right">
+        <div class="topbar__social">
+          <a href="#contacto" aria-label="Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+          <a href="#contacto" aria-label="WhatsApp"><i class="fab fa-whatsapp" aria-hidden="true"></i></a>
+          <a href="#contacto" aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+          <a href="#contacto" aria-label="TikTok"><i class="fab fa-tiktok" aria-hidden="true"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===================== HEADER ===================== -->
+<header class="header" id="inicio">
+  <div class="container-fluid">
+    <div class="header__inner">
+      <div class="header__left">
+        <div class="header__logo"><a href="#inicio"><img src="./assets/logo-marc.png" alt="Marc Home"></a></div>
+        <nav>
+          <ul class="menu">
+            <li class="current"><a href="#inicio">Inicio</a></li>
+            <li><a href="#nosotros">Nosotros</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#productos">Productos</a></li>
+            <li><a href="#nosotros">Blog</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+            <li><a href="#contacto">Preguntas Frecuentes</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="header__right">
+        <div class="burger" aria-hidden="true"><span></span><span></span><span></span></div>
+        <a href="#productos" class="header__search" aria-label="Buscar"><i class="icon icon-search" aria-hidden="true"></i></a>
+        <a href="#contacto" class="btn header__btn"><span>Contáctanos</span><i class="icon icon-right-arrow" aria-hidden="true"></i></a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ===================== HERO ===================== -->
+<section class="hero">
+  <div class="hero__carousel">
+    <div class="hero__item">
+      <div class="hero__bg" style="background-image:url('./assets/PORTADA-2.jpg')"></div>
+      <div class="hero__wrapper">
+        <div class="hero__left">
+          <p class="hero__tagline">BIENVENIDO A MARC HOME</p>
+          <h2 class="hero__title">Expertos en Pisos y Revestimientos</h2>
+          <a href="#productos" class="btn"><span>Conoce más</span><i class="icon icon-right-arrow" aria-hidden="true"></i></a>
+        </div>
+        <div class="hero__right">
+          <div class="hero__image">
+            <div class="hero__image__one">
+              <div class="hero__inner"><img src="./assets/doussie.jpg" alt="Piso laminado Doussie"></div>
+              <div class="hero__tiles">
+                <div class="hero__tiles__circle"></div>
+                <h5 class="hero__pill hero__tiles__title">Pisos Laminados</h5>
+              </div>
+            </div>
+            <div class="hero__image__two">
+              <div class="hero__inner"><img src="./assets/negro.webp" alt="Wall panel negro"></div>
+              <div class="hero__shape">
+                <div class="hero__shape__circle"></div>
+                <h5 class="hero__pill hero__shape__title">Wallpanel</h5>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <button class="hero__nav hero__nav--prev" type="button">Previo <i class="icon icon-right-arrow" aria-hidden="true"></i></button>
+    <button class="hero__nav hero__nav--next" type="button">Siguiente <i class="icon icon-right-arrow" aria-hidden="true"></i></button>
+    <div class="hero__counter">
+      <span class="hero__counter__total">05</span>
+      <span class="hero__counter__current">02</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== NOSOTROS ===================== -->
+<section class="about" id="nosotros">
+  <div class="about__bg" style="background-image:url('./assets/about-bg-2-1.png')"></div>
+  <div class="container">
+    <div class="about__grid">
+      <div class="about__image">
+        <img src="./assets/about-2-1.jpg" alt="Instalación de pisos Marc Home">
+        <div class="about__image__float"><img src="./assets/about-2-2.jpg" alt="Acabados Marc Home"></div>
+        <div class="about__experience"><b>5</b><span>Años de<br>Experiencia</span></div>
+      </div>
+      <div class="about__content">
+        <div class="sec-title">
+          <p class="sec-title__tagline">Nosotros</p>
+          <h2 class="sec-title__title">Lo Mejor en Pisos y Acabados</h2>
+        </div>
+        <h3 class="about__text-title">Calidad y Durabilidad</h3>
+        <p class="about__text">En Marc Home, nos dedicamos a ofrecer la mejor calidad en productos decorativos para el hogar. Nos esforzamos por proporcionar productos duraderos y estéticamente atractivos que satisfagan las necesidades de nuestros clientes.</p>
+        <ul class="about__list">
+          <li>Innovación y Calidad en Pisos</li>
+          <li>Menor Mantenimiento</li>
+          <li>Compromiso con la Excelencia</li>
+          <li>Resistente al Calor</li>
+        </ul>
+        <a href="#contacto" class="btn"><span>Conoce más</span><i class="icon icon-right-arrow" aria-hidden="true"></i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== BANNER 360 ===================== -->
+<section class="banner">
+  <div class="container">
+    <h2>Explora Nuestros Pisos SPC en 360°</h2>
+    <p>Descubre la variedad de modelos y diseños que ofrecemos con nuestro recorrido virtual.</p>
+    <a href="#productos" class="btn"><span>Haz clic aquí</span><i class="icon icon-right-arrow" aria-hidden="true"></i></a>
+  </div>
+</section>
+
+<!-- ===================== PRODUCTOS ===================== -->
+<section class="products" id="productos">
+  <div class="container">
+    <div class="sec-title sec-title--center">
+      <p class="sec-title__tagline">Productos</p>
+      <h2 class="sec-title__title">Nuestros Productos</h2>
+    </div>
+    <div class="filters">
+      <span class="is-active">Todas las categorías</span>
+      <span>Cornisas</span>
+      <span>Laminas Marmolizadas</span>
+      <span>Molduras</span>
+      <span>Pisos Laminados</span>
+      <span>Pisos SPC de Lujo</span>
+      <span>Pisos SPC Económicos</span>
+      <span>Wall Panel</span>
+      <span>Zocalos</span>
+    </div>
+    <div class="products__grid">
+      <article class="product">
+        <div class="product__media"><img src="./assets/prod-laminas-marmol.jpg" alt="Laminas de Marmol"></div>
+        <span class="product__cat">Laminas Marmolizadas</span>
+        <h3 class="product__title">Laminas de Marmol</h3>
+      </article>
+      <article class="product">
+        <div class="product__media"><img src="./assets/prod-molduras-exterior.jpg" alt="Molduras para Exterior"></div>
+        <span class="product__cat">Molduras</span>
+        <h3 class="product__title">Molduras para Exterior</h3>
+      </article>
+      <article class="product">
+        <div class="product__media"><img src="./assets/prod-molduras.jpg" alt="Molduras"></div>
+        <span class="product__cat">Molduras</span>
+        <h3 class="product__title">Molduras</h3>
+      </article>
+      <article class="product">
+        <div class="product__media"><img src="./assets/pisos-laminados.jpg" alt="Pisos Laminados"></div>
+        <span class="product__cat">Pisos Laminados</span>
+        <h3 class="product__title">Pisos Laminados</h3>
+      </article>
+      <article class="product">
+        <div class="product__media"><img src="./assets/prod-cornisas.jpg" alt="Cornisas"></div>
+        <span class="product__cat">Cornisas</span>
+        <h3 class="product__title">Cornisas</h3>
+      </article>
+      <article class="product">
+        <div class="product__media"><img src="./assets/cornisa-techo.jpg" alt="Cornisas para Exterior"></div>
+        <span class="product__cat">Cornisas</span>
+        <h3 class="product__title">Cornisas para Exterior</h3>
+      </article>
+      <article class="product">
+        <div class="product__media"><img src="./assets/prod-cornisas-led.jpg" alt="Cornisas para Luz Led"></div>
+        <span class="product__cat">Cornisas</span>
+        <h3 class="product__title">Cornisas para Luz Led</h3>
+      </article>
+      <article class="product">
+        <div class="product__media"><img src="./assets/prod-wallpanel-interior.jpg" alt="Wall Panel Para Interiores"></div>
+        <span class="product__cat">Wall Panel</span>
+        <h3 class="product__title">Wall Panel Para Interiores</h3>
+      </article>
+      <article class="product">
+        <div class="product__media"><img src="./assets/wall-exte.jpg" alt="Wall Panel Para Exteriores"></div>
+        <span class="product__cat">Wall Panel</span>
+        <h3 class="product__title">Wall Panel Para Exteriores</h3>
+      </article>
+    </div>
+    <div class="products__more">
+      <a href="#contacto" class="btn btn--dark"><span>Cargar más</span><i class="icon icon-right-arrow" aria-hidden="true"></i></a>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== SERVICIOS ===================== -->
+<section class="services" id="servicios">
+  <div class="container">
+    <div class="sec-title">
+      <p class="sec-title__tagline">Servicios</p>
+      <h2 class="sec-title__title">Nuestros Servicios</h2>
+    </div>
+    <div class="services__grid">
+      <article class="service">
+        <div class="service__media"><img src="./assets/expertise-1-1.jpg" alt="Instalación de pisos y acabados"></div>
+        <div class="service__body">
+          <h3>Instalación de Pisos y Acabados</h3>
+          <p>Equipo especializado en la instalación de pisos de alta calidad, con acabados prolijos y entrega puntual.</p>
+          <span class="service__link">Ver más <i class="icon icon-right-arrow" aria-hidden="true"></i></span>
+        </div>
+      </article>
+      <article class="service">
+        <div class="service__media"><img src="./assets/service-2-5.jpg" alt="Remodelación de acabados de casas y oficinas"></div>
+        <div class="service__body">
+          <h3>Remodelación de Acabados de Casas y Oficinas</h3>
+          <p>Renovamos tus espacios con pisos, wall panel, molduras y cornisas que transforman el ambiente por completo.</p>
+          <span class="service__link">Ver más <i class="icon icon-right-arrow" aria-hidden="true"></i></span>
+        </div>
+      </article>
+      <article class="service">
+        <div class="service__media"><img src="./assets/service-2-2.jpg" alt="Proyectos de construcción"></div>
+        <div class="service__body">
+          <h3>Proyectos de Construcción</h3>
+          <p>Acompañamos tu proyecto desde la selección de materiales hasta la instalación final, con asesoría técnica.</p>
+          <span class="service__link">Ver más <i class="icon icon-right-arrow" aria-hidden="true"></i></span>
+        </div>
+      </article>
+      <article class="service">
+        <div class="service__media"><img src="./assets/service-2-3.jpg" alt="Desarrollo de productos"></div>
+        <div class="service__body">
+          <h3>Desarrollo de Productos</h3>
+          <p>Diseñamos y desarrollamos líneas de acabados a medida para proyectos residenciales y comerciales.</p>
+          <span class="service__link">Ver más <i class="icon icon-right-arrow" aria-hidden="true"></i></span>
+        </div>
+      </article>
+      <article class="service">
+        <div class="service__media"><img src="./assets/service-2-1.jpg" alt="Importación de acabados para la construcción"></div>
+        <div class="service__body">
+          <h3>Importación de Acabados para la Construcción</h3>
+          <p>Traemos directamente los mejores acabados del mercado para asegurarte calidad y el mejor precio.</p>
+          <span class="service__link">Ver más <i class="icon icon-right-arrow" aria-hidden="true"></i></span>
+        </div>
+      </article>
+      <article class="service service--cta" id="contacto">
+        <h3>¿Tienes un proyecto en mente?</h3>
+        <p>Cuéntanos qué espacio quieres transformar y te asesoramos con los acabados ideales para tu presupuesto.</p>
+        <a href="mailto:ventas@marchomecenter.com" class="btn"><span>Escríbenos</span><i class="icon icon-right-arrow" aria-hidden="true"></i></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div class="footer__about">
+        <div class="footer__logo"><img src="./assets/logo-marc.png" alt="Marc Home"></div>
+        <p>Pisos laminados, pisos SPC, wall panel, molduras, cornisas y zócalos. Calidad y durabilidad para transformar tus espacios.</p>
+        <div class="footer__social">
+          <a href="#inicio" aria-label="Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+          <a href="#inicio" aria-label="WhatsApp"><i class="fab fa-whatsapp" aria-hidden="true"></i></a>
+          <a href="#inicio" aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+          <a href="#inicio" aria-label="TikTok"><i class="fab fa-tiktok" aria-hidden="true"></i></a>
+        </div>
+      </div>
+      <div>
+        <h4>Web</h4>
+        <ul>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#nosotros">Nosotros</a></li>
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#productos">Productos</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Servicios</h4>
+        <ul>
+          <li><a href="#servicios">Instalación de Pisos y Acabados</a></li>
+          <li><a href="#servicios">Remodelación de Casas y Oficinas</a></li>
+          <li><a href="#servicios">Proyectos de Construcción</a></li>
+          <li><a href="#servicios">Desarrollo de Productos</a></li>
+          <li><a href="#servicios">Importación de Acabados</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contáctanos</h4>
+        <ul class="footer__contact">
+          <li><span class="icon icon-location" aria-hidden="true"></span><span>Av. Paseo de la República 1576, 2do piso - Lince, Lima, Perú</span></li>
+          <li><span class="icon icon-paper-plane" aria-hidden="true"></span><a href="mailto:ventas@marchomecenter.com">ventas@marchomecenter.com</a></li>
+          <li><span class="icon icon-phone-call" aria-hidden="true"></span><a href="tel:51998266538">998 266 538</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">© Copyright 2026 Marc Home. Todos los derechos reservados.</div>
+  </div>
+</footer>
+
+  <div data-ijv-demo-badge style="position:relative;z-index:1;padding:14px 16px 90px;text-align:center;font:400 12px/1.5 system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;color:#94a3b8;background:#0f172a">
+    Demo preparada por <a href="https://ijvagency.com/" target="_blank" rel="noopener noreferrer" style="color:#cbd5e1;text-decoration:underline">IJV Agency</a> para Marc Home Center — sitio de muestra, no es la web oficial.
+  </div>
+  <script>
+window["marchomeAgentConfig"] = Object.assign(window["marchomeAgentConfig"] || {}, { webhook: "https://meta.ijvagency.com/webhook/marchome-demo-agent", leadsWebhook: "https://meta.ijvagency.com/webhook/marchome-demo-leads" });
+/* ============================================================================
+ * MARC HOME CENTER — Widget de chat embebible (IJV Agency)
+ * ----------------------------------------------------------------------------
+ * Generado por IJV Factory — NO editar a mano: cambios van al factory.config.json
+ * y se regenera. Patrón canónico extraído de mmdent/widget/agent.js.
+ *
+ * Distribución recomendada vía jsDelivr (repo público):
+ *   https://cdn.jsdelivr.net/gh/nachojr2003/marchome-site@main/widget/agent.js
+ *
+ * Uso en el sitio del cliente:
+ *   <script>
+ *     window.marchomeAgentConfig = { }; // overrides opcionales — los defaults van embebidos
+ *   <\/script>
+ *   <script src=".../widget/agent.js" defer><\/script>
+ *
+ * Sin dependencias externas. IIFE puro, vanilla JS (ES5).
+ * ============================================================================ */
+(function () {
+  'use strict';
+
+  /* ---------------- Config con DEFAULTS embebidos (regla #11: si el
+   * integrador pasa config parcial, NADA queda undefined) ---------------- */
+  var DEFAULTS = {
+    n8nBase:        "https://meta.ijvagency.com",
+    webhook:        null,
+    leadsWebhook:   null,
+    privacyUrl:     '/politica-privacidad',
+    logoUrl:        "https://marchome-demo.vercel.app/assets/logo-marc.png",
+    primary:        '#8A0A19',
+    secondary:      '#2B1E16',
+    accent:         '#F5F5F5',
+    fontFamily:     "DM Sans,system-ui,-apple-system,'Segoe UI',sans-serif,'Segoe UI Emoji','Apple Color Emoji','Noto Color Emoji'",
+    timeoutMs:      45000,   /* >= 30s: queries con RAG completo cortan a 15s (regla #10).
+                              * 45000 y no 40000: la espera real que ve el usuario es
+                              * timeoutMs × (1 + maxRetries), así que el knob que importa
+                              * es maxRetries. Un turno vivo nunca llega a 40s (RAG p99
+                              * ~10s + self-call del retry-on-empty ~5s, regla #84): entre
+                              * 40 y 45 solo cambia cuánto tarda en rendirse lo ya muerto. */
+    maxRetries:     1,
+    typewriter:     true,
+    typewriterCps:  90,
+    agentName:      "Marco",
+    clientName:     "Marc Home Center",
+    /* Subtítulo del encabezado: dice a QUÉ ATIENDE el agente, nunca qué es. Una
+     * etiqueta de bot aquí lo delata antes de que escriba una palabra (regla
+     * #114). Se personaliza con `agente.subtitulo_widget` en el config. */
+    headerSubtitle: "Atención al cliente",
+
+
+    welcomeMessage: "Hola, soy Marco, de Marc Home Center. Te ayudo a elegir entre pisos laminados, SPC, wall panel, molduras o zócalos, te resuelvo dudas de instalación, garantía y envíos, y coordino tu visita al showroom en Lince o la toma de medidas en tu proyecto. ¿Qué ambiente quieres renovar?"
+  };
+  var CFG = window.marchomeAgentConfig = window.marchomeAgentConfig || {};
+  for (var k in DEFAULTS) { if (CFG[k] === undefined || CFG[k] === null) CFG[k] = DEFAULTS[k]; }
+  if (!CFG.webhook)      CFG.webhook      = CFG.n8nBase + '/webhook/marchome-agent';
+  if (!CFG.leadsWebhook) CFG.leadsWebhook = CFG.n8nBase + '/webhook/marchome-leads';
+
+  var QUICK_BUTTONS = [];
+
+  /* ---------------- Utilidades ---------------- */
+  function escapeHtml(s) {
+    return String(s == null ? '' : s)
+      .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+  }
+  function parseMd(text) {
+    var s = escapeHtml(text);
+    s = s.replace(/```([\s\S]*?)```/g, function (_, c) { return '<pre>' + c + '</pre>'; });
+    s = s.replace(/`([^`]+)`/g, '<code>$1</code>');
+    s = s.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
+    s = s.replace(/(^|[^*])\*([^*\n]+)\*/g, '$1<em>$2</em>');
+    s = s.replace(/\[([^\]]+)\]\((https?:[^)]+)\)/g,
+      '<a href="$2" target="_blank" rel="noopener">$1</a>');
+    s = s.replace(/(^|\s)(https?:\/\/[^\s<]+)/g,
+      '$1<a href="$2" target="_blank" rel="noopener">$2</a>');
+    s = s.replace(/(^|\n)- (.+)/g, '$1<li>$2</li>');
+    s = s.replace(/(<li>[\s\S]*?<\/li>)(?!\s*<li>)/g, '<ul>$1</ul>');
+    /* Regla #27: strip de placeholders alucinados por el LLM.
+       Restringido a placeholders CONOCIDOS: un strip genérico \[[a-z_]+\]
+       borraba texto legítimo entre corchetes (ej. "[PDF]", "[borrador]"). */
+    s = s.replace(/\{\{[^}]+\}\}/g, '').replace(/\{first_name\}/gi, '')
+      .replace(/\[(nombre|name|first_name|usuario|user)\]/gi, '');
+    /* Segunda capa: MARCAS INTERNAS del sistema. El nodo Finalize del workflow ya
+       las strippea; esto es la red por si un turno las deja pasar — el usuario
+       jamás debe leer "[CONSENT_OK]" ni "[PENDIENTE CLIENTE: precio]".
+       Lista EXPLÍCITA a propósito: un \[[A-Z_]{3,}\] genérico borraría texto
+       legítimo del negocio ("[PDF]", "[IVA]", "[RUC]") — misma lección que el
+       strip de placeholders de arriba (regla #27). Marca nueva en un workflow
+       ⇒ agregarla también aquí. */
+    s = s.replace(/\[\/?(CONSENT_OK|CONSENT|HANDOFF|ESCALATED|ESCALAR|LEAD_OK|NO_KB|IMG:[^\]]*|PENDIENTE[^\]]*)\]/gi, '');
+    s = s.replace(/\n{2,}/g, '</p><p>').replace(/\n/g, '<br>');
+    return '<p>' + s + '</p>';
+  }
+  function uuid() {
+    return 'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g, function (c) {
+      var r = Math.random() * 16 | 0, v = c === 'x' ? r : (r & 0x3 | 0x8);
+      return v.toString(16);
+    });
+  }
+
+  /* Regla #61: TTL de inactividad — Cmd+Shift+R NO limpia sessionStorage; sin
+   * TTL la Simple Memory del agente arrastra la conversación vieja. */
+  var SESSION_TTL_MS = 30 * 60 * 1000;
+  var SS_PREFIX = 'marchome_';
+  function getSessionId() {
+    var s = sessionStorage.getItem(SS_PREFIX + 'session_id');
+    var last = parseInt(sessionStorage.getItem(SS_PREFIX + 'session_last') || '0', 10);
+    var now = Date.now();
+    if (!s || (last && (now - last) > SESSION_TTL_MS)) {
+      s = uuid();
+      sessionStorage.setItem(SS_PREFIX + 'session_id', s);
+      sessionStorage.removeItem(SS_PREFIX + 'messages');
+    }
+    sessionStorage.setItem(SS_PREFIX + 'session_last', String(now));
+    return s;
+  }
+  function resetSession() {
+    sessionStorage.removeItem(SS_PREFIX + 'session_id');
+    sessionStorage.removeItem(SS_PREFIX + 'session_last');
+    sessionStorage.removeItem(SS_PREFIX + 'messages');
+    return getSessionId();
+  }
+
+  /* Persistencia de mensajes: sobreviven al refresh, no al cerrar la pestaña */
+  function loadMessages() {
+    try { return JSON.parse(sessionStorage.getItem(SS_PREFIX + 'messages') || '[]'); }
+    catch (e) { return []; }
+  }
+  function saveMessage(role, text) {
+    try {
+      var m = loadMessages();
+      m.push({ role: role, text: text });
+      if (m.length > 60) m = m.slice(-60);
+      sessionStorage.setItem(SS_PREFIX + 'messages', JSON.stringify(m));
+    } catch (e) { /* quota: silencioso */ }
+  }
+
+  /* ---------------- CSS inyectado ----------------
+   * Regla #15: CSS defensivo para <img> (librerías emoji del sitio convierten
+   * unicode a <img>; sin esto un 👋 sale de 600px) + fuentes emoji en la pila. */
+  var CSS = [
+    ':root{--ijv-primary:' + CFG.primary + ';--ijv-secondary:' + CFG.secondary + ';--ijv-accent:' + CFG.accent + ';}',
+    '.ijv-launcher{position:fixed;bottom:22px;right:22px;height:60px;padding:0 22px;border-radius:30px;background:#fff;color:var(--ijv-primary);border:0;cursor:pointer;box-shadow:0 10px 30px rgba(0,0,0,.28);display:flex;align-items:center;justify-content:center;z-index:2147483000;transition:transform .2s ease}',
+    '.ijv-launcher:hover{transform:scale(1.05)}',
+    '.ijv-launcher img{height:36px;width:auto;display:block;object-fit:contain}',
+    '.ijv-root *,.ijv-root *::before,.ijv-root *::after{box-sizing:border-box}',
+    '.ijv-root{position:fixed;bottom:100px;right:22px;width:380px;max-width:calc(100vw - 24px);height:600px;max-height:calc(100vh - 120px);background:#fff;border-radius:18px;box-shadow:0 20px 60px rgba(0,0,0,.25);display:flex;flex-direction:column;overflow:hidden;z-index:2147483000;font-family:' + CFG.fontFamily + ';color:var(--ijv-secondary);transform:translateY(20px);opacity:0;pointer-events:none;transition:transform .25s ease,opacity .2s ease}',
+    '.ijv-root.ijv-open{transform:translateY(0);opacity:1;pointer-events:auto}',
+    '.ijv-head{background:var(--ijv-primary);color:#fff;padding:14px 16px;display:flex;align-items:center;gap:12px}',
+    '.ijv-head img{height:44px;width:auto;background:#fff;border-radius:10px;padding:6px 10px;flex-shrink:0;display:block}',
+    '.ijv-head .ijv-title{font-weight:700;font-size:15px;line-height:1.2}',
+    '.ijv-head .ijv-sub{font-size:12px;opacity:.85}',
+    '.ijv-head .ijv-actions{margin-left:auto;display:flex;gap:6px}',
+    '.ijv-head button{background:rgba(255,255,255,.15);border:0;color:#fff;width:30px;height:30px;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:15px}',
+    '.ijv-head button:hover{background:rgba(255,255,255,.28)}',
+    '.ijv-msgs{flex:1;overflow-y:auto;padding:16px;background:#FAFAFA;display:flex;flex-direction:column;gap:10px;scroll-behavior:smooth}',
+    '.ijv-msg{max-width:84%;padding:10px 13px;border-radius:14px;font-size:14px;line-height:1.45;word-wrap:break-word}',
+    '.ijv-msg p{margin:0 0 6px}.ijv-msg p:last-child{margin:0}',
+    '.ijv-msg ul{margin:4px 0 4px 18px;padding:0}.ijv-msg li{margin:2px 0}',
+    '.ijv-msg a{color:var(--ijv-primary);text-decoration:underline}',
+    '.ijv-msg code{background:rgba(0,0,0,.08);padding:1px 5px;border-radius:4px;font-size:13px}',
+    '.ijv-msg img{max-width:1.2em!important;max-height:1.2em!important;display:inline-block!important;vertical-align:text-bottom!important}',
+    '.ijv-bot{align-self:flex-start;background:#fff;border:1px solid #E8E8E8;border-top-left-radius:4px;color:var(--ijv-secondary)}',
+    '.ijv-user{align-self:flex-end;background:var(--ijv-primary);color:#fff;border-top-right-radius:4px}',
+    '.ijv-user a{color:#fff}',
+    '.ijv-typing{align-self:flex-start;display:flex;gap:4px;padding:10px 14px;background:#fff;border:1px solid #E8E8E8;border-radius:14px;border-top-left-radius:4px}',
+    '.ijv-typing span{width:7px;height:7px;background:var(--ijv-primary);border-radius:50%;opacity:.4;animation:ijvBlink 1.2s infinite}',
+    '.ijv-typing span:nth-child(2){animation-delay:.2s}.ijv-typing span:nth-child(3){animation-delay:.4s}',
+    '@keyframes ijvBlink{0%,80%,100%{opacity:.3;transform:translateY(0)}40%{opacity:1;transform:translateY(-3px)}}',
+    '.ijv-cta{display:flex;gap:8px;flex-wrap:wrap;margin:4px 0 6px}',
+    '.ijv-pill{background:var(--ijv-accent);color:var(--ijv-primary);border:1px solid rgba(0,0,0,.08);padding:6px 12px;border-radius:999px;font-size:12.5px;cursor:pointer;font-weight:600;transition:all .15s;font-family:inherit}',
+    '.ijv-pill:hover{background:var(--ijv-primary);color:#fff;border-color:var(--ijv-primary)}',
+    '.ijv-form{background:#fff;border:1px solid #E8E8E8;border-radius:12px;padding:14px;margin:8px 0;display:flex;flex-direction:column;gap:8px;align-self:stretch}',
+    '.ijv-form h4{margin:0 0 4px;font-size:14px;color:var(--ijv-secondary)}',
+    '.ijv-form input,.ijv-form textarea{width:100%;padding:9px 11px;border:1px solid #D8D8D8;border-radius:8px;font-size:13.5px;font-family:inherit;color:var(--ijv-secondary);background:#fff}',
+    '.ijv-form input:focus,.ijv-form textarea:focus{outline:none;border-color:var(--ijv-primary)}',
+    '.ijv-form button{background:var(--ijv-primary);color:#fff;border:0;padding:10px;border-radius:8px;font-weight:600;cursor:pointer;font-size:13.5px;font-family:inherit}',
+    '.ijv-form button:disabled{opacity:.6;cursor:wait}',
+    '.ijv-form .ijv-hp{display:none!important}',
+    '.ijv-form .ijv-legal{margin:0;font-size:10.5px;line-height:1.45;color:#8a8a8a}',
+    '.ijv-form .ijv-legal a{color:var(--ijv-primary);text-decoration:underline}',
+    '.ijv-cal{background:linear-gradient(135deg,var(--ijv-primary),var(--ijv-secondary));border-radius:12px;padding:16px;margin:8px 0;align-self:stretch;color:#fff}',
+    '.ijv-cal p{margin:0 0 10px;font-size:13.5px;line-height:1.45}',
+    '.ijv-cal a{display:inline-block;background:#fff;color:var(--ijv-primary);font-weight:700;padding:9px 16px;border-radius:8px;text-decoration:none;font-size:13.5px}',
+    '.ijv-input{display:flex;gap:8px;padding:12px;border-top:1px solid #E8E8E8;background:#fff;align-items:flex-end}',
+    '.ijv-input textarea{flex:1;border:1px solid #D8D8D8;border-radius:12px;padding:10px 12px;font-family:inherit;font-size:14px;resize:none;max-height:100px;min-height:40px;color:var(--ijv-secondary)}',
+    '.ijv-input textarea:focus{outline:none;border-color:var(--ijv-primary)}',
+    '.ijv-input button{background:var(--ijv-primary);color:#fff;border:0;width:40px;height:40px;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center;flex-shrink:0}',
+    '.ijv-input button:disabled{opacity:.5;cursor:not-allowed}',
+    '.ijv-input button svg{width:18px;height:18px;fill:#fff}',
+    '.ijv-foot{padding:8px 12px 10px;background:#fff;border-top:1px solid #E8E8E8;text-align:center;font-size:10.5px;color:#8a8a8a;line-height:1.5}',
+    '.ijv-foot a{color:var(--ijv-primary);text-decoration:none;font-weight:600}',
+    '.ijv-foot a:hover{text-decoration:underline}',
+    '.ijv-foot .ijv-foot-powered{display:block;margin-top:3px;font-size:10px;color:#9a9a9a}',
+    '.ijv-foot .ijv-foot-powered a{color:#9a9a9a;font-weight:500}',
+    '.ijv-toast{position:absolute;top:70px;left:50%;transform:translateX(-50%);background:var(--ijv-secondary);color:#fff;padding:8px 14px;border-radius:8px;font-size:12.5px;opacity:0;transition:opacity .2s;pointer-events:none}',
+    '.ijv-toast.ijv-show{opacity:.95}',
+    '@media (max-width:480px){.ijv-root{width:calc(100vw - 16px);height:calc(100vh - 90px);bottom:80px;right:8px}.ijv-launcher{bottom:16px;right:16px;height:54px;padding:0 18px}.ijv-launcher img{height:32px}}'
+  ].join('');
+
+  /* ---------------- Render de la UI ---------------- */
+  var styleEl = document.createElement('style');
+  styleEl.textContent = CSS;
+  document.head.appendChild(styleEl);
+
+  var launcher = document.createElement('button');
+  launcher.className = 'ijv-launcher';
+  launcher.setAttribute('aria-label', 'Abrir chat ' + CFG.clientName);
+  launcher.innerHTML = '<img src="' + escapeHtml(CFG.logoUrl) + '" alt="' + escapeHtml(CFG.clientName) + '" />';
+  document.body.appendChild(launcher);
+
+  var root = document.createElement('div');
+  root.className = 'ijv-root';
+  root.setAttribute('role', 'dialog');
+  root.setAttribute('aria-label', 'Chat de ' + CFG.clientName);
+  root.innerHTML =
+    '<div class="ijv-head">' +
+      '<img src="' + escapeHtml(CFG.logoUrl) + '" alt="' + escapeHtml(CFG.clientName) + '" />' +
+      '<div>' +
+        '<div class="ijv-title">' + escapeHtml(CFG.clientName) + '</div>' +
+        '<div class="ijv-sub">' + escapeHtml(CFG.agentName) + ' · ' + escapeHtml(CFG.headerSubtitle) + '</div>' +
+      '</div>' +
+      '<div class="ijv-actions">' +
+        '<button type="button" class="ijv-reset" aria-label="Reiniciar conversación" title="Nueva conversación">⟳</button>' +
+        '<button type="button" class="ijv-close" aria-label="Cerrar chat" title="Cerrar">✕</button>' +
+      '</div>' +
+      '<div class="ijv-toast">Conversación reiniciada</div>' +
+    '</div>' +
+    '<div class="ijv-msgs" aria-live="polite" aria-atomic="false"></div>' +
+    '<div class="ijv-input">' +
+      '<textarea rows="1" maxlength="2000" placeholder="Escribe tu mensaje…" aria-label="Escribe tu mensaje"></textarea>' +
+      '<button type="button" class="ijv-send" aria-label="Enviar">' +
+        '<svg viewBox="0 0 24 24"><path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/></svg>' +
+      '</button>' +
+    '</div>' +
+    '<div class="ijv-foot">' +
+      'Al usar este chat aceptas la <a href="' + escapeHtml(CFG.privacyUrl) + '" target="_blank" rel="noopener">política de privacidad</a> de ' + escapeHtml(CFG.clientName) + '.' +
+      '<span class="ijv-foot-powered"><a href="https://ijvagency.com/" target="_blank" rel="noopener">Powered by IJV</a></span>' +
+    '</div>';
+  document.body.appendChild(root);
+
+  /* Logo con fallback: si la URL del logo falla (típico en demos con dominio
+   * ficticio, o si el sitio del cliente mueve el archivo), el launcher cae a un
+   * ícono de chat y el header oculta la imagen rota — nunca se ve un img roto. */
+  var CHAT_ICON = '<svg viewBox="0 0 24 24" width="30" height="30" fill="currentColor" aria-hidden="true"><path d="M12 3C6.48 3 2 6.94 2 11.5c0 2.3 1.13 4.38 2.97 5.88L4 21l4.02-1.6c1.2.38 2.5.6 3.98.6 5.52 0 10-3.94 10-8.5S17.52 3 12 3z"/></svg>';
+  var lImg = launcher.querySelector('img');
+  if (lImg) {
+    var lFallback = function () { launcher.innerHTML = CHAT_ICON; };
+    lImg.onerror = lFallback;
+    if (lImg.complete && lImg.naturalWidth === 0) lFallback();
+  }
+  var hImg = root.querySelector('.ijv-head img');
+  if (hImg) {
+    var hFallback = function () { hImg.style.display = 'none'; };
+    hImg.onerror = hFallback;
+    if (hImg.complete && hImg.naturalWidth === 0) hFallback();
+  }
+
+  var $msgs  = root.querySelector('.ijv-msgs');
+  var $input = root.querySelector('textarea');
+  var $send  = root.querySelector('.ijv-send');
+  var $close = root.querySelector('.ijv-close');
+  var $reset = root.querySelector('.ijv-reset');
+  var $toast = root.querySelector('.ijv-toast');
+
+  var isOpen = false;
+  var isBusy = false;
+  var welcomed = false;
+
+  /* Regla #19: rAF obligatorio — sin él Safari/iOS deja el scroll anclado
+   * arriba mientras el bot escribe. */
+  function scrollToBottom() {
+    $msgs.scrollTop = $msgs.scrollHeight;
+    if (typeof requestAnimationFrame === 'function') {
+      requestAnimationFrame(function () { $msgs.scrollTop = $msgs.scrollHeight; });
+    }
+  }
+  function showToast(t) {
+    $toast.textContent = t;
+    $toast.classList.add('ijv-show');
+    setTimeout(function () { $toast.classList.remove('ijv-show'); }, 1800);
+  }
+  function pushUser(text, opts) {
+    var div = document.createElement('div');
+    div.className = 'ijv-msg ijv-user';
+    div.textContent = text;
+    $msgs.appendChild(div);
+    scrollToBottom();
+    if (!opts || !opts.skipSave) saveMessage('user', text);
+  }
+  function pushBot(text, opts) {
+    opts = opts || {};
+    var div = document.createElement('div');
+    div.className = 'ijv-msg ijv-bot';
+    $msgs.appendChild(div);
+    if (!opts.skipSave) saveMessage('bot', text);
+    if (CFG.typewriter && !opts.instant) {
+      typewrite(div, text);
+    } else {
+      div.innerHTML = parseMd(text);
+      scrollToBottom();
+    }
+    return div;
+  }
+  /* Typewriter: re-parsea markdown en cada step y scrollea con rAF (regla #19) */
+  function typewrite(div, fullText) {
+    var i = 0;
+    var step = Math.max(1, Math.round(CFG.typewriterCps / 30));
+    var timer = setInterval(function () {
+      i += step;
+      if (i >= fullText.length) {
+        clearInterval(timer);
+        div.innerHTML = parseMd(fullText);
+        scrollToBottom();
+        return;
+      }
+      div.innerHTML = parseMd(fullText.slice(0, i));
+      scrollToBottom();
+    }, 33);
+  }
+  function pushCTA(buttons) {
+    var row = document.createElement('div');
+    row.className = 'ijv-cta';
+    buttons.forEach(function (b) {
+      var p = document.createElement('button');
+      p.type = 'button';
+      p.className = 'ijv-pill';
+      p.textContent = b.label;
+      p.addEventListener('click', b.onClick);
+      row.appendChild(p);
+    });
+    $msgs.appendChild(row);
+    scrollToBottom();
+    return row;
+  }
+  function showTyping() {
+    var t = document.createElement('div');
+    t.className = 'ijv-typing';
+    t.innerHTML = '<span></span><span></span><span></span>';
+    $msgs.appendChild(t);
+    scrollToBottom();
+    return t;
+  }
+  function removeEl(el) { if (el && el.parentNode) el.parentNode.removeChild(el); }
+
+  /* ---------------- Call al webhook del agente ---------------- */
+  function callAgent(message, attempt) {
+    attempt = attempt || 0;
+    var ctrl = new AbortController();
+    var timer = setTimeout(function () { ctrl.abort(); }, CFG.timeoutMs);
+    return fetch(CFG.webhook, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        message: message,
+        sessionId: getSessionId(),
+        origin: window.location.origin,
+        channel: 'web'
+      }),
+      signal: ctrl.signal
+    })
+    .then(function (r) {
+      clearTimeout(timer);
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      return r.json();
+    })
+    .catch(function (err) {
+      clearTimeout(timer);
+      if (attempt < CFG.maxRetries) return callAgent(message, attempt + 1);
+      throw err;
+    });
+  }
+
+  /* ---------------- Lead form (honeypot anti-bot) ---------------- */
+  function showLeadForm(prefill) {
+    if ($msgs.querySelector('.ijv-form')) { scrollToBottom(); return; }
+    prefill = prefill || {};
+    var form = document.createElement('form');
+    form.className = 'ijv-form';
+    form.innerHTML =
+      '<h4>Déjanos tus datos y te contactamos</h4>' +
+      '<input type="text" name="nombre" placeholder="Nombre completo *" required value="' + escapeHtml(prefill.nombre || '') + '">' +
+      '<input type="email" name="email" placeholder="Correo electrónico *" required value="' + escapeHtml(prefill.email || '') + '">' +
+      '<input type="tel" name="telefono" placeholder="Teléfono / WhatsApp (opcional)" value="' + escapeHtml(prefill.telefono || '') + '">' +
+      '<textarea name="consulta" rows="2" placeholder="Cuéntanos brevemente (opcional)"></textarea>' +
+      '<input type="text" name="hp" class="ijv-hp" tabindex="-1" autocomplete="off">' +
+      /* Línea legal del formulario: el footer del chat enlaza la política, pero el
+       * formulario es donde el usuario ENTREGA sus datos — ahí tiene que estar el
+       * enlace (regla #14, misma lógica) y el recordatorio de qué NO mandar por
+       * este medio. La segunda frase se ajusta al vertical: un prestador de salud
+       * (legal.datos_salud) pide explícitamente no enviar estudios clínicos. */
+      '<p class="ijv-legal">Al enviar aceptas el tratamiento de tus datos conforme al ' +
+        '<a href="' + escapeHtml(CFG.privacyUrl) + '" target="_blank" rel="noopener">aviso de privacidad</a>. ' +
+        'No compartas por este medio información sensible ni documentos personales.</p>' +
+      '<button type="submit">Enviar</button>';
+    $msgs.appendChild(form);
+    scrollToBottom();
+
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var btn = form.querySelector('button[type="submit"]');
+      btn.disabled = true;
+      btn.textContent = 'Enviando…';
+      var fd = new FormData(form);
+      fetch(CFG.leadsWebhook, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          nombre: fd.get('nombre'),
+          email: fd.get('email'),
+          telefono: fd.get('telefono'),
+          consulta: fd.get('consulta'),
+          hp: fd.get('hp'),
+          session_id: getSessionId(),
+          origin: window.location.origin
+        })
+      })
+      .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r; })
+      .then(function () {
+        removeEl(form);
+        pushBot('¡Listo! Recibimos tus datos. El equipo de ' + CFG.clientName + ' te contacta muy pronto.', { instant: true });
+        afterLeadCTA();
+      })
+      .catch(function () {
+        btn.disabled = false;
+        btn.textContent = 'Reintentar';
+        pushBot('Hubo un problema al enviar. Por favor intenta de nuevo.', { instant: true });
+      });
+    });
+  }
+
+  /* Regla #20: el usuario que dejó datos está CALIENTE — no cerrar con
+   * "te escribimos pronto" seco: CTA inmediato a Calendly / WhatsApp. */
+  function afterLeadCTA() {
+
+
+  }
+
+  /* ---------------- Intent helpers ---------------- */
+
+  function wantsContactForm(text) {
+    return /\b(lead|llama(me|r)|mis datos|dejo mis datos|d[ée]jame datos|quiero que me contacten)\b/i.test(text || '');
+  }
+
+  /* ---------------- Envío de mensajes ---------------- */
+  function send(text) {
+    text = (text || '').trim();
+    if (!text || isBusy) return;
+    pushUser(text);
+    $input.value = '';
+    autoSize();
+    isBusy = true;
+    $send.disabled = true;
+
+    var typing = showTyping();
+
+    callAgent(text)
+      .then(function (data) {
+        removeEl(typing);
+        var reply = (data && (data.output || data.response || data.text)) || 'Disculpa, no pude procesar tu mensaje. ¿Puedes reformularlo?';
+        pushBot(reply);
+
+        var showsForm = (data && (data.lead_intent || data.showForm)) || wantsContactForm(text);
+        var wantsContactBtn = /\b(equipo|contactar|asesor|coordinar)\b/i.test(reply);
+        var ctas = [];
+
+        /* Regla #18: botón persistente, NUNCA auto-open que tape la respuesta */
+        if (wantsContactBtn && !showsForm) {
+          ctas.push({ label: 'Contactar al equipo', onClick: function () { showLeadForm({ nombre: data && data.nombre, email: data && data.email, telefono: data && data.telefono }); } });
+        }
+        if (ctas.length) pushCTA(ctas);
+        if (showsForm) showLeadForm({ nombre: data && data.nombre, email: data && data.email, telefono: data && data.telefono });
+      })
+      .catch(function () {
+        removeEl(typing);
+        pushBot('Ups, tuve un problema de conexión. ¿Puedes intentarlo de nuevo?', { instant: true });
+
+      })
+      .then(function () {
+        isBusy = false;
+        $send.disabled = false;
+        $input.focus();
+      });
+  }
+
+  /* ---------------- Auto-resize textarea ---------------- */
+  function autoSize() {
+    $input.style.height = 'auto';
+    $input.style.height = Math.min($input.scrollHeight, 100) + 'px';
+  }
+  $input.addEventListener('input', autoSize);
+  $input.addEventListener('keydown', function (e) {
+    if (e.key === 'Enter' && !e.shiftKey) {
+      e.preventDefault();
+      send($input.value);
+    }
+  });
+  $send.addEventListener('click', function () { send($input.value); });
+
+  /* ---------------- Welcome + quick buttons ---------------- */
+  function showWelcome() {
+    /* El welcome NO pasa por send(): jamás dispara detección de lead (regla #18) */
+    pushBot(CFG.welcomeMessage, { instant: true, skipSave: true });
+    if (QUICK_BUTTONS.length) {
+      pushCTA(QUICK_BUTTONS.map(function (b) {
+        return { label: b.label, onClick: function () { send(b.mensaje); } };
+      }));
+    }
+  }
+  function restoreHistory() {
+    var hist = loadMessages();
+    if (!hist.length) return false;
+    hist.forEach(function (m) {
+      if (m.role === 'user') pushUser(m.text, { skipSave: true });
+      else pushBot(m.text, { instant: true, skipSave: true });
+    });
+    return true;
+  }
+
+  /* ---------------- Open / close / reset ---------------- */
+  function openChat() {
+    isOpen = true;
+    root.classList.add('ijv-open');
+    launcher.style.display = 'none';
+    if (!welcomed) {
+      welcomed = true;
+      getSessionId(); /* aplica TTL antes de restaurar */
+      if (!restoreHistory()) showWelcome();
+    }
+    setTimeout(function () { $input.focus(); }, 200);
+  }
+  function closeChat() {
+    isOpen = false;
+    root.classList.remove('ijv-open');
+    launcher.style.display = 'flex';
+  }
+  launcher.addEventListener('click', openChat);
+  $close.addEventListener('click', closeChat);
+  $reset.addEventListener('click', function () {
+    resetSession();
+    $msgs.innerHTML = '';
+    showToast('Conversación reiniciada');
+    setTimeout(showWelcome, 250);
+  });
+
+  /* ---------------- API pública opcional ---------------- */
+  window.marchomeAgent = {
+    open:  openChat,
+    close: closeChat,
+    reset: function () { $reset.click(); },
+    send:  send
+  };
+})();
+
+  </script>
+</body>
+</html>
